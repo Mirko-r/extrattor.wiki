@@ -15,4 +15,4 @@ Extractor is very easy to use;
 
 Ex.
 
-`$ extract /path/to/archive1 /path/to/archive2  `
+`$ extractor /path/to/archive1 /path/to/archive2  `
